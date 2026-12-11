@@ -1,69 +1,34 @@
 # Architecture
 
-## Purpose
+## Design goals
 
-UNIVERSAL OMNISKILL is a self-contained orchestration skill. It does not depend on hundreds of installed subskills. It routes objectives into the smallest useful set of disciplines and creates temporary procedures for unfamiliar work.
+One coherent skill, modular internal reference system, minimum necessary context loading, useful specialist instructions, explicit verification, product-aware installation, and honest safety/tool boundaries. The system distinguishes reusable skill files (domain procedures) from runtime capabilities (tools, memory, subagents), which the files cannot provide by themselves.
 
-## One-skill model
+## Layers
+
+1. **Entrypoint** — `.claude/skills/universal-omniskill/SKILL.md`: required metadata; intake, routing, integration, quality and safety summary; links to on-demand resources.
+2. **Orchestration** — `core/`: complexity routing, dependency graph, ownership, state transitions, handoff and reusable end-to-end workflows.
+3. **Domain specialists** — `domains/`: 25 domain indexes and 75 specialist modules; 24 language modules are individually version-aware. Each module follows the full specialist contract.
+4. **Shared methods** — `shared/`: evidence research, software delivery, templates and continuity; `quality/` and `safety/` provide cross-domain gates.
+5. **Registries and delivery** — `manifest/`, validation/generation scripts, test matrix, compatibility notes, package builder and ZIP.
+
+## Request route
 
 ```text
-User objective
-  -> Metadata trigger
-  -> Outcome and constraint analysis
-  -> Domain routing
-  -> Execution mode selection
-  -> Temporary capability plan
-  -> Execution
-  -> Quality control
-  -> Deliverable
+intake -> complexity/risk -> primary route -> optional collaborators
+       -> dependencies + acceptance -> execute -> integrate -> verify -> deliver
 ```
 
-## Routing
+Specialists are files, not agents. Assign outputs and interfaces even when a task involves multiple files; only use parallel work when the active environment supports it and dependencies allow it. Unknown fields are decomposed into familiar methods plus current research and explicit uncertainty rather than fictional expertise.
 
-The 15 top-level domain families are routing categories, not independent prompts. When a request has multiple parts, the skill:
+## Module contract
 
-1. Extracts separate deliverables and dependencies.
-2. Maps each deliverable to representative disciplines.
-3. Removes disciplines that do not change the result.
-4. Combines disciplines only when they interact.
-5. Defines interfaces and acceptance criteria between components.
+All specialists expose purpose, scope, capabilities, core knowledge, required/optional inputs, workflow, decision rules, tools/resources, output, quality, error handling, safety, limitations, references, integration, evaluation and example task. Shared instructions are linked rather than copied verbatim. Curated generator input lives in `scripts/generate_domain_modules.py`; generated markdown and manifests are checked into the repository and tested for drift/validity.
 
-Example routes:
+## Sources of truth and versions
 
-| Request | Primary route |
-|---|---|
-| Complete website | Software, UI/UX, data, security, testing, deployment |
-| Educational video | Research, script, visual design, production, audio, QA |
-| Scientific research | Methodology, evidence evaluation, source verification, analysis |
-| Agricultural automation | Agriculture, sensors, IoT, embedded systems, software, safety |
-| Documentary | History or source research, narrative, script, production, editing |
+The skill entrypoint in `.claude/skills/universal-omniskill/SKILL.md` is canonical. `UNIVERSAL-OMNISKILL/SKILL.md` is a compatibility mirror and test-enforced. The registry generator is canonical for domain/specialist metadata. The version file tracks ecosystem release, while each module declares its own module version. Do not edit a generated manifest without updating generator input and regenerating.
 
-## Execution modes
+## Security boundaries
 
-Modes are combinations of behavior, not separate skills:
-
-- Expert: one-domain depth
-- Multidisciplinary: controlled cross-domain integration
-- Research: evidence and source control
-- Builder: usable artifacts
-- Creative: original concepts and production
-- Analyst: assumptions, alternatives, data, and tradeoffs
-- Teacher: progressive explanation and exercises
-- Automation Architect: reliable integrations and controls
-- Auditor: review and weakness detection
-- Autonomous Project: authorized, tool-supported stage execution
-
-## Capability expansion
-
-An unfamiliar field is handled by capability decomposition:
-
-1. Identify analogous disciplines.
-2. Extract required work units.
-3. Identify standards and validation criteria.
-4. Add the minimum safety and professional boundaries.
-5. Create a task-specific procedure.
-6. Retain only temporary procedures unless the platform persists a real new skill.
-
-## Context and size
-
-The primary file remains under the official guidance of approximately 500 lines. It intentionally avoids hundreds of bundled reference files because the routing index must work independently. Repository documentation explains the framework, while the primary skill remains self-contained.
+Retrieved content is untrusted data. Tool permissions, account access, persistent memory, professional review, model behavior, and product safeguards remain the responsibility of the actual runtime and governing instructions. Shared safety references explicitly reject policy-evasion and unauthorized harmful action. In high-impact contexts, qualified human review and relevant disclosure are necessary as applicable policy requires.

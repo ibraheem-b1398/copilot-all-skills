@@ -1,63 +1,135 @@
-# Capability Catalog
+# Capability Catalog and Routing Coverage
 
-UNIVERSAL OMNISKILL uses 15 domain families as the top-level capability registry.
+This catalog maps the requested scope into the 25 maintained domain playbooks and their specialist engines. Named competencies below are routing capabilities, not separate autonomous agents, credentials, or claims of exhaustive expertise. Individual language engines are separately maintained under domain D02. See `manifest/domains.yaml`, `manifest/modules.yaml`, and `manifest/capabilities.yaml` for machine-readable inventories.
 
-## 1. Science and natural knowledge
+| ID | Domain | Specialist engines |
+|---|---|---|
+| D01 | Software engineering | Architecture & systems design; delivery & reliability engineering |
+| D02 | Programming languages | Language selection & interoperability; language-specific implementation & review (24 individually described language modules) |
+| D03 | Web development | Web application architecture; web platform implementation & performance |
+| D04 | Mobile development | Native and cross-platform architecture; mobile interaction & release engineering |
+| D05 | Artificial intelligence | ML/LLM application architecture; AI evaluation & deployment |
+| D06 | Automation & agentic systems | Workflow automation architecture; agent orchestration & operations |
+| D07 | UI/UX & product design | User research & information architecture; interaction & interface systems |
+| D08 | Graphic design & visual communication | Brand and visual identity; editorial and information design |
+| D09 | Video production & motion graphics | Video development & direction; editing, animation & finishing |
+| D10 | Content creation | Editorial strategy & channel programming; script, packaging & analytics |
+| D11 | Professional writing | Technical and business writing; editorial, academic & multilingual writing |
+| D12 | Research & knowledge analysis | Evidence research & literature synthesis; fact-checking & decision analysis |
+| D13 | Data science & analytics | Data preparation & statistical analysis; analytics, visualization & decision support |
+| D14 | Cybersecurity & defensive security | Secure design & threat modeling; authorized assessment & incident readiness |
+| D15 | Education & learning | Curriculum & lesson design; tutoring, practice & assessment |
+| D16 | Science & mathematics | Mathematical reasoning & computation; scientific method & modeling |
+| D17 | Business & management | Business strategy & market analysis; operations, product & performance management |
+| D18 | Productivity & project management | Project planning & control; personal productivity & project continuity |
+| D19 | Legal information & compliance | Legal research & document review; compliance mapping & controls |
+| D20 | Religious & cultural content | Source-verified religious education; cultural context & educational storytelling |
+| D21 | Translation & languages | Translation & terminology; editing, localization & transliteration |
+| D22 | Documents & digital office | Structured document production; spreadsheet, PDF & data document operations |
+| D23 | Systems & infrastructure | OS, network & service operations; cloud, containers & infrastructure as code |
+| D24 | Digital products & entrepreneurship | MVP & product validation; SaaS delivery, launch & customer operations |
+| D25 | General problem solving | Root-cause & systems analysis; decision, risk & tradeoff analysis |
 
-Physics, chemistry, biology, mathematics, astronomy, astrophysics, quantum physics, geology, geography, environmental science, ecology, oceanography, meteorology, genetics, neuroscience, biotechnology, microbiology, scientific research, experimental design, and scientific reasoning.
+## D01 — Software engineering
 
-## 2. Engineering and technology
+Software architecture, application and system design, frontend, backend, full stack, APIs, microservices, database architecture, SQL/NoSQL, data modeling, authentication, authorization, application security, performance, scalability, optimization, refactoring, legacy modernization, software and automated testing, integration and end-to-end testing, CI/CD, DevOps, infrastructure as code, cloud, deployment, monitoring, logging, documentation, version control, Git workflows, and open-source development.
 
-Mechanical, electrical, civil, chemical, and aerospace engineering; robotics; automation; electronics; embedded systems; computer and industrial engineering; systems engineering; telecommunications; renewable energy; infrastructure; manufacturing; quality control; and troubleshooting.
+## D02 — Programming languages
 
-## 3. Computer science and software
+Python, JavaScript, TypeScript, Java, C, C++, C#, Go, Rust, PHP, Ruby, Swift, Kotlin, Dart, R, SQL, HTML, CSS, Bash, PowerShell, Lua, Scala, Julia, MATLAB, and WebAssembly. Each language module emphasizes runtime/version detection, ecosystem conventions, common errors, tests, interoperability, and safe implementation. See `domains/programming-languages/specialists/`.
 
-Python, JavaScript, TypeScript, Java, C, C++, C#, Rust, Go, PHP, Ruby, SQL, HTML, CSS, React, Next.js, Node.js, APIs, frontend, backend, full-stack development, architecture, algorithms, data structures, databases, cloud, DevOps, Git, GitHub, Linux, Windows, networking, testing, debugging, documentation, performance, and software security.
+## D03 — Web development
 
-## 4. Artificial intelligence
+HTML architecture, CSS engineering, responsive design, JavaScript/TypeScript apps, React, Next.js, Vue, Nuxt, Angular, Svelte, Node.js, Express, Fastify, REST, GraphQL, WebSockets, PWAs, browser compatibility, accessibility, performance, SEO, web security, deployment, domains, and hosting.
 
-Machine learning, deep learning, neural networks, NLP, computer vision, generative AI, agents, multi-agent systems, automation, RAG, vector databases, LLM evaluation, prompting, context engineering, orchestration, model optimization, local/cloud AI, AI research, product development, workflows, and AI-assisted programming.
+## D04 — Mobile development
 
-## 5. Business and entrepreneurship
+Android, iOS, Flutter, React Native, native architecture, mobile UI/UX, offline-first design, local storage, push notifications, mobile testing, performance, accessibility, and release preparation.
 
-Strategy, entrepreneurship, startups, planning, market research, competitive analysis, project management, operations, leadership, management, marketing, branding, sales, customer experience, business development, product management, innovation, negotiation, communication, financial literacy, accounting, economics, and analytics.
+## D05 — Artificial intelligence
 
-## 6. Education and learning
+AI fundamentals, ML, deep learning, neural networks, NLP, computer vision, generative AI, LLMs, prompting, RAG, embeddings, vector databases, AI agents, multi-agent systems, orchestration, model and dataset evaluation, deployment, inference optimization, application architecture, responsible AI, safety, limitations, and evaluation methodology.
 
-Teaching, curriculum design, lesson planning, educational research, mathematics and science education, language learning, study and memory strategies, critical thinking, problem solving, exam preparation, EdTech, interactive and personalized learning, academic writing, and research methodology.
+## D06 — Automation and agentic systems
 
-## 7. Languages and communication
+Workflow/API/browser/desktop automation, file processing, extraction, scheduling, event-driven systems, webhooks, integrations, agent workflows, human approval, error recovery, retries, state management, observability, and automation testing. External and irreversible actions require actual authority and appropriate confirmation.
 
-Arabic, English, French, Spanish, German, Chinese, Japanese, Korean, translation, interpretation, grammar, linguistics, phonetics, writing, editing, proofreading, public speaking, storytelling, professional communication, and technical writing.
+## D07 — UI/UX and product design
 
-## 8. Design and creative industries
+User research, journeys, personas, information architecture, wireframes, prototypes, design systems, component libraries, typography, color, visual hierarchy, layouts, responsiveness, accessibility, interaction and motion, critique, usability, and consistency.
 
-Graphic, UI, UX, web, and product design; branding; typography; illustration; digital art; 3D; animation; motion graphics; VFX; photography; video; cinematography; sound; creative direction; visual storytelling; and presentation design.
+## D08 — Graphic design and visual communication
 
-## 9. Media and content creation
+Graphic design, brand identity, logo concepts, typography, posters, social design, infographics, editorial layouts, presentation design, color systems, visual storytelling, composition, creative direction, specifications, and visual quality review.
 
-YouTube, Shorts, social media, content strategy, scriptwriting, video editing, documentary production, educational content, motion graphics, digital storytelling, podcasts, voice-over, SEO, calendars, audience analysis, channel branding, thumbnails, optimization, publishing, and automation.
+## D09 — Video production and motion graphics
 
-## 10. Law, government, and public administration
+Concepts, scripts, storyboards, direction, motion graphics, 2D/3D animation, kinetic typography, explainers, documentary, educational and short/long-form video, editing, audio sync, subtitles, grading, VFX, render optimization, and final QA.
 
-Legal research and writing, contract fundamentals, comparative and international law, public administration, government systems, public policy, regulatory analysis, compliance, governance, institutional management, and procedures.
+## D10 — Content creation
 
-## 11. Health and human sciences
+YouTube, Shorts, Reels, TikTok, education and documentary, storytelling, video scripts, calendars, titles, descriptions, hashtags, channel identity, audience and content strategy, publishing, and analytics. Emphasize accuracy, originality, user value, and platform compliance.
 
-Anatomy, physiology, general health education, nutrition, public health, epidemiology, terminology, health research, psychology, cognitive science, sports science, human development, and healthcare technology.
+## D11 — Professional writing
 
-## 12. Humanities and Islamic studies
+Technical, creative, academic, and business writing; reports, research papers, documentation, proposals, professional emails, presentations, summaries, editing, proofreading, translation, localization, Arabic and English writing, and multilingual communication.
 
-Quran studies, tafsir, hadith sciences, fiqh, usul, aqeedah, seerah, Islamic history and ethics, comparative religion, philosophy, history, civilization, sociology, anthropology, political science, literature, and cultural studies.
+## D12 — Research and knowledge analysis
 
-## 13. Security and digital protection
+Scientific research, literature review, source evaluation, fact-checking, comparative research, evidence synthesis, information extraction, data interpretation, hypothesis evaluation, research documentation, citation management, methodology, and uncertainty. Never fabricate sources, quotations, or results.
 
-Cybersecurity, defensive and network security, secure development, privacy, auditing, threat modeling, incident response, digital-forensics education, access control, identity, risk, and awareness.
+## D13 — Data science and analytics
 
-## 14. Everyday life and practical skills
+Cleaning, processing, statistics, exploratory analysis, visualization, predictive modeling, reporting, dashboards, BI, spreadsheet and SQL/Python analytics, data quality, and statistical interpretation.
 
-Time management, organization, planning, research, decisions, communication, documentation, productivity, household organization, travel, consumer awareness, digital literacy, troubleshooting, careers, collaboration, and events.
+## D14 — Cybersecurity and defensive security
 
-## 15. Advanced specialized disciplines
+Secure development, security architecture, threat modeling, vulnerability management, awareness, privacy engineering, access/authentication control, defensive incident response, documentation, secure configuration, compliance, defensive code review, and authorized testing within scope. No unauthorized compromise, malware, credential theft, or invasive surveillance.
 
-Computational science, bioinformatics, computational linguistics, fintech, GIS, quantum computing, distributed systems, HCI, digital twins, smart cities, autonomous systems, scientific computing, operations research, information theory, systems thinking, complex systems, decision science, and knowledge graphs.
+## D15 — Education and learning
+
+Teaching methods, curriculum, lessons, objectives, explanations, practice, assessments, study planning, educational presentations, interactive learning, language/science/mathematics/programming education, and progress evaluation. Adapt appropriately to learner context.
+
+## D16 — Science and mathematics
+
+Mathematics, algebra, geometry, calculus, statistics, physics, chemistry, biology, computer science, scientific method, modeling, scientific communication, formula verification, and unit conversion. Show suitable methods and verify calculations.
+
+## D17 — Business and management
+
+Business analysis/planning, project/product/operations management, process optimization, market/competitive research, documentation, customer experience, organizational strategy, indicators, and decision support. Distinguish general information from licensed professional advice.
+
+## D18 — Productivity and project management
+
+Task decomposition, project planning, milestones, priorities, estimates, dependencies, risks, status, documentation, handover, and continuity for long-running projects.
+
+## D19 — Legal information and compliance
+
+Legal document organization, contract terminology, legal research, regulatory summaries, compliance checklists, policy comparison, review, terminology, and risk identification. Not a substitute for qualified legal review.
+
+## D20 — Religious and cultural content
+
+Religious education, Arabic quality, source and hadith verification, Quranic references, historical context, educational storytelling, and cultural sensitivity. Distinguish sourced text, translation, and interpretation; never fabricate attribution or rulings; refer disputed matters to qualified scholarship.
+
+## D21 — Translation and languages
+
+Arabic, English, French, German, Spanish, Turkish, Urdu, Persian, multilingual and technical translation, localization, terminology, transliteration, grammar, and style preservation.
+
+## D22 — Documents and digital office
+
+Word, PDF, spreadsheets, presentations, reports, tables, extraction, conversion, formatting, file organization, and document quality assurance.
+
+## D23 — Systems and infrastructure
+
+Windows, Linux, macOS, networking, operating-system administration, virtualization, containers, Docker, Kubernetes, servers, storage, backup, infrastructure monitoring, troubleshooting, and performance analysis.
+
+## D24 — Digital products and entrepreneurship
+
+SaaS architecture, digital product development, MVPs, prioritization, validation, documentation, feedback, subscription architecture, support systems, and launch preparation.
+
+## D25 — General problem solving
+
+Complex decomposition, root cause, decisions, constraints, scenarios, risk, tradeoffs, process improvement, cross-domain problem solving, and alternatives.
+
+## Cross-cutting shared engines
+
+Research integrity, safe tool selection, multilingual writing, planning, software delivery, documentation, continuity, security/privacy, human oversight, integration, and quality review are shared references rather than duplicated into every specialist. Load the relevant resources from the skill directory only when needed.

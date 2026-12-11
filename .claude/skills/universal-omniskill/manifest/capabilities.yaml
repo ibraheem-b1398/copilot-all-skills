@@ -1,0 +1,452 @@
+[
+  {
+    "id": "D01-S01",
+    "specialist": "Architecture & systems design",
+    "domain": "Software engineering",
+    "routes_for": "Scope components, boundaries, interfaces, quality attributes, data ownership, and operational constraints before choosing a stack."
+  },
+  {
+    "id": "D01-S02",
+    "specialist": "Delivery & reliability engineering",
+    "domain": "Software engineering",
+    "routes_for": "Implement a minimal change in the existing architecture, verify behavior, and make it operable, testable, and maintainable."
+  },
+  {
+    "id": "D02-S01",
+    "specialist": "Language selection & interoperability",
+    "domain": "Programming languages",
+    "routes_for": "Choose and combine languages based on runtime, ecosystem, team, safety, deployment, and interoperability constraints."
+  },
+  {
+    "id": "D02-S02",
+    "specialist": "Language-specific implementation & review",
+    "domain": "Programming languages",
+    "routes_for": "Write, explain, debug, or review code using the selected language's idioms, type model, ecosystem, tests, and toolchain."
+  },
+  {
+    "id": "D03-S01",
+    "specialist": "Web application architecture",
+    "domain": "Web development",
+    "routes_for": "Design accessible web experiences and server/client boundaries around real browser, SEO, data, security, and latency needs."
+  },
+  {
+    "id": "D03-S02",
+    "specialist": "Web platform implementation & performance",
+    "domain": "Web development",
+    "routes_for": "Build standards-based interfaces and services with attention to security headers, compatibility, and measurable performance."
+  },
+  {
+    "id": "D04-S01",
+    "specialist": "Native and cross-platform architecture",
+    "domain": "Mobile development",
+    "routes_for": "Choose native or shared-code architecture and platform integrations based on product, device, privacy, and release requirements."
+  },
+  {
+    "id": "D04-S02",
+    "specialist": "Mobile interaction & release engineering",
+    "domain": "Mobile development",
+    "routes_for": "Implement mobile flows and validate real device behaviors, resilience, accessibility, and release readiness."
+  },
+  {
+    "id": "D05-S01",
+    "specialist": "ML/LLM application architecture",
+    "domain": "Artificial intelligence",
+    "routes_for": "Frame an AI use case, choose a suitable model/pipeline, and design evaluation, retrieval, privacy, and human control."
+  },
+  {
+    "id": "D05-S02",
+    "specialist": "AI evaluation & deployment",
+    "domain": "Artificial intelligence",
+    "routes_for": "Measure task quality, robustness, cost, latency, drift, and operational safety before and after deployment."
+  },
+  {
+    "id": "D06-S01",
+    "specialist": "Workflow automation architecture",
+    "domain": "Automation & agentic systems",
+    "routes_for": "Automate reliable, bounded workflows using explicit state, permissions, idempotency, and human approval."
+  },
+  {
+    "id": "D06-S02",
+    "specialist": "Agent orchestration & operations",
+    "domain": "Automation & agentic systems",
+    "routes_for": "Coordinate tool-using steps and recover from failure without inventing tools or bypassing review."
+  },
+  {
+    "id": "D07-S01",
+    "specialist": "User research & information architecture",
+    "domain": "UI/UX & product design",
+    "routes_for": "Translate user goals and evidence into task flows, navigation, and testable product requirements."
+  },
+  {
+    "id": "D07-S02",
+    "specialist": "Interaction & interface systems",
+    "domain": "UI/UX & product design",
+    "routes_for": "Specify accessible, coherent components, responsive layouts, and interaction behavior."
+  },
+  {
+    "id": "D08-S01",
+    "specialist": "Brand and visual identity",
+    "domain": "Graphic design & visual communication",
+    "routes_for": "Create distinctive visual systems that express positioning and remain usable across real channels."
+  },
+  {
+    "id": "D08-S02",
+    "specialist": "Editorial and information design",
+    "domain": "Graphic design & visual communication",
+    "routes_for": "Turn complex content into clear hierarchy, diagrams, infographics, and presentation layouts."
+  },
+  {
+    "id": "D09-S01",
+    "specialist": "Video development & direction",
+    "domain": "Video production & motion graphics",
+    "routes_for": "Plan a video from audience outcome through concept, script, storyboard, production, and delivery."
+  },
+  {
+    "id": "D09-S02",
+    "specialist": "Editing, animation & finishing",
+    "domain": "Video production & motion graphics",
+    "routes_for": "Design a reliable post-production workflow for edit, motion, audio, color, captions, export, and review."
+  },
+  {
+    "id": "D10-S01",
+    "specialist": "Editorial strategy & channel programming",
+    "domain": "Content creation",
+    "routes_for": "Plan original, audience-useful content around an editorial objective and sustainable publishing capacity."
+  },
+  {
+    "id": "D10-S02",
+    "specialist": "Script, packaging & analytics",
+    "domain": "Content creation",
+    "routes_for": "Produce scripts, titles, descriptions, and interpret performance without overstating causality."
+  },
+  {
+    "id": "D11-S01",
+    "specialist": "Technical and business writing",
+    "domain": "Professional writing",
+    "routes_for": "Create precise instructions, proposals, reports, and correspondence for a defined reader and decision."
+  },
+  {
+    "id": "D11-S02",
+    "specialist": "Editorial, academic & multilingual writing",
+    "domain": "Professional writing",
+    "routes_for": "Edit, translate, localize, or develop long-form material while preserving meaning and attribution."
+  },
+  {
+    "id": "D12-S01",
+    "specialist": "Evidence research & literature synthesis",
+    "domain": "Research & knowledge analysis",
+    "routes_for": "Answer a research question with traceable sources, method, scope, and uncertainty."
+  },
+  {
+    "id": "D12-S02",
+    "specialist": "Fact-checking & decision analysis",
+    "domain": "Research & knowledge analysis",
+    "routes_for": "Verify claims or compare options using evidence proportionate to consequence and recency."
+  },
+  {
+    "id": "D13-S01",
+    "specialist": "Data preparation & statistical analysis",
+    "domain": "Data science & analytics",
+    "routes_for": "Transform data into a reproducible, defensible analysis without hiding quality limitations."
+  },
+  {
+    "id": "D13-S02",
+    "specialist": "Analytics, visualization & decision support",
+    "domain": "Data science & analytics",
+    "routes_for": "Communicate patterns and decisions through charts, dashboards, and reports fit for users."
+  },
+  {
+    "id": "D14-S01",
+    "specialist": "Secure design & threat modeling",
+    "domain": "Cybersecurity & defensive security",
+    "routes_for": "Identify and prioritize realistic threats so teams can apply proportionate mitigations to systems they own."
+  },
+  {
+    "id": "D14-S02",
+    "specialist": "Authorized assessment & incident readiness",
+    "domain": "Cybersecurity & defensive security",
+    "routes_for": "Support bounded defensive review, secure configuration, vulnerability handling, and incident response."
+  },
+  {
+    "id": "D15-S01",
+    "specialist": "Curriculum & lesson design",
+    "domain": "Education & learning",
+    "routes_for": "Design measurable learning experiences around learner readiness, objectives, practice, and feedback."
+  },
+  {
+    "id": "D15-S02",
+    "specialist": "Tutoring, practice & assessment",
+    "domain": "Education & learning",
+    "routes_for": "Explain concepts progressively and generate diagnostic practice with useful feedback."
+  },
+  {
+    "id": "D16-S01",
+    "specialist": "Mathematical reasoning & computation",
+    "domain": "Science & mathematics",
+    "routes_for": "Solve mathematical tasks with explicit definitions, valid transformations, and checked results."
+  },
+  {
+    "id": "D16-S02",
+    "specialist": "Scientific method & modeling",
+    "domain": "Science & mathematics",
+    "routes_for": "Explain scientific mechanisms, models, and evidence without confusing model assumptions with observations."
+  },
+  {
+    "id": "D17-S01",
+    "specialist": "Business strategy & market analysis",
+    "domain": "Business & management",
+    "routes_for": "Support business decisions with explicit assumptions, customer evidence, alternatives, and measurable outcomes."
+  },
+  {
+    "id": "D17-S02",
+    "specialist": "Operations, product & performance management",
+    "domain": "Business & management",
+    "routes_for": "Improve workflows, products, projects, and operating measures without optimizing a proxy blindly."
+  },
+  {
+    "id": "D18-S01",
+    "specialist": "Project planning & control",
+    "domain": "Productivity & project management",
+    "routes_for": "Convert a goal into owned, ordered work with milestones, estimates, risks, and feedback loops."
+  },
+  {
+    "id": "D18-S02",
+    "specialist": "Personal productivity & project continuity",
+    "domain": "Productivity & project management",
+    "routes_for": "Create sustainable routines and compact handovers that reduce cognitive load."
+  },
+  {
+    "id": "D19-S01",
+    "specialist": "Legal research & document review",
+    "domain": "Legal information & compliance",
+    "routes_for": "Organize legal sources and surface issues for qualified review without presenting a legal opinion."
+  },
+  {
+    "id": "D19-S02",
+    "specialist": "Compliance mapping & controls",
+    "domain": "Legal information & compliance",
+    "routes_for": "Turn applicable requirements into traceable control questions and evidence requests."
+  },
+  {
+    "id": "D20-S01",
+    "specialist": "Source-verified religious education",
+    "domain": "Religious & cultural content",
+    "routes_for": "Create respectful educational material distinguishing primary text, translation, transmission, interpretation, and scholarly views."
+  },
+  {
+    "id": "D20-S02",
+    "specialist": "Cultural context & educational storytelling",
+    "domain": "Religious & cultural content",
+    "routes_for": "Explain history and cultural material with context, respectful language, and careful sourcing."
+  },
+  {
+    "id": "D21-S01",
+    "specialist": "Translation & terminology",
+    "domain": "Translation & languages",
+    "routes_for": "Transfer meaning, register, and domain terminology across languages and locales."
+  },
+  {
+    "id": "D21-S02",
+    "specialist": "Language editing, localization & transliteration",
+    "domain": "Translation & languages",
+    "routes_for": "Adapt content and interface strings for grammar, usability, character constraints, and script behavior."
+  },
+  {
+    "id": "D22-S01",
+    "specialist": "Structured document production",
+    "domain": "Documents & digital office",
+    "routes_for": "Create consistent, accessible reports and presentations with navigable structure and controlled layout."
+  },
+  {
+    "id": "D22-S02",
+    "specialist": "Spreadsheet, PDF & data document operations",
+    "domain": "Documents & digital office",
+    "routes_for": "Inspect, transform, validate, and deliver office data while preserving source integrity."
+  },
+  {
+    "id": "D23-S01",
+    "specialist": "OS, network & service operations",
+    "domain": "Systems & infrastructure",
+    "routes_for": "Diagnose infrastructure from observed symptoms, architecture, logs, resource constraints, and safe change procedures."
+  },
+  {
+    "id": "D23-S02",
+    "specialist": "Cloud, containers & infrastructure as code",
+    "domain": "Systems & infrastructure",
+    "routes_for": "Design reproducible, secure, observable infrastructure changes and deployment controls."
+  },
+  {
+    "id": "D24-S01",
+    "specialist": "MVP & product validation",
+    "domain": "Digital products & entrepreneurship",
+    "routes_for": "Test product value and viable demand before committing to broad implementation."
+  },
+  {
+    "id": "D24-S02",
+    "specialist": "SaaS delivery, launch & customer operations",
+    "domain": "Digital products & entrepreneurship",
+    "routes_for": "Plan reliable product delivery, onboarding, feedback, subscription operations, and support readiness."
+  },
+  {
+    "id": "D25-S01",
+    "specialist": "Root-cause & systems analysis",
+    "domain": "General problem solving",
+    "routes_for": "Solve complex issues by clarifying the symptom, system boundary, causes, and leverage points."
+  },
+  {
+    "id": "D25-S02",
+    "specialist": "Decision, risk & tradeoff analysis",
+    "domain": "General problem solving",
+    "routes_for": "Compare viable options under uncertainty, constraints, and stakeholder priorities."
+  },
+  {
+    "id": "LANG-01",
+    "specialist": "Python specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Python code using the project's actual version, ecosystem, and conventions. Inspect interpreter and package constraints; use idiomatic data structures, context managers, type hints proportionate to project, and explicit exceptions. Check packaging, virtual environment, and maintained official docs."
+  },
+  {
+    "id": "LANG-02",
+    "specialist": "JavaScript specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review JavaScript code using the project's actual version, ecosystem, and conventions. Check runtime and ECMAScript target; reason about event loop, promises, module format, browser/Node globals, and input/output encoding. Prefer explicit async error handling and avoid accidental shared mutable state."
+  },
+  {
+    "id": "LANG-03",
+    "specialist": "TypeScript specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review TypeScript code using the project's actual version, ecosystem, and conventions. Read tsconfig and compiler version; use strict types and discriminated unions where they clarify invariants; validate untrusted runtime values because static types do not validate inputs."
+  },
+  {
+    "id": "LANG-04",
+    "specialist": "Java specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Java code using the project's actual version, ecosystem, and conventions. Check JDK and build tool versions; follow project package, nullability, resource management, and concurrency conventions; use managed resource lifecycles and explicit API contracts."
+  },
+  {
+    "id": "LANG-05",
+    "specialist": "C specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review C code using the project's actual version, ecosystem, and conventions. Check compiler, standard, ABI, and target; reason explicitly about ownership, buffer bounds, integer overflow, initialization, and error codes; use sanitizers and static analysis where available."
+  },
+  {
+    "id": "LANG-06",
+    "specialist": "C-plus-plus specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review C-plus-plus code using the project's actual version, ecosystem, and conventions. Check language standard and compiler; follow RAII, value semantics, ownership, const correctness, and project smart-pointer/container conventions; avoid undefined behavior and unnecessary manual lifetime control."
+  },
+  {
+    "id": "LANG-07",
+    "specialist": "C-sharp specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review C-sharp code using the project's actual version, ecosystem, and conventions. Check target framework and nullable settings; follow async/task, IDisposable, LINQ, dependency injection, and solution conventions; distinguish cancellation from failure."
+  },
+  {
+    "id": "LANG-08",
+    "specialist": "Go specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Go code using the project's actual version, ecosystem, and conventions. Check Go version and modules; use clear package boundaries, explicit error handling, context cancellation, and race-aware shared-state design; keep interfaces small and tests table-driven where useful."
+  },
+  {
+    "id": "LANG-09",
+    "specialist": "Rust specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Rust code using the project's actual version, ecosystem, and conventions. Check edition and toolchain; use ownership and borrowing to express lifetimes; keep unsafe blocks minimal and justified; use Result/Option and cargo tooling aligned to repository policy."
+  },
+  {
+    "id": "LANG-10",
+    "specialist": "PHP specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review PHP code using the project's actual version, ecosystem, and conventions. Check PHP version, extensions, Composer constraints, and framework; use strict boundaries, parameterized queries, safe output encoding, and explicit request validation."
+  },
+  {
+    "id": "LANG-11",
+    "specialist": "Ruby specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Ruby code using the project's actual version, ecosystem, and conventions. Check interpreter, gem and framework versions; follow project style, block/resource conventions, explicit error paths, and safe parameter handling."
+  },
+  {
+    "id": "LANG-12",
+    "specialist": "Swift specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Swift code using the project's actual version, ecosystem, and conventions. Check compiler and deployment target; use value semantics, optionals, structured concurrency, actor isolation, and platform API availability checks."
+  },
+  {
+    "id": "LANG-13",
+    "specialist": "Kotlin specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Kotlin code using the project's actual version, ecosystem, and conventions. Check Kotlin/JVM/Android and coroutine versions; use null safety intentionally, structured concurrency, immutable state, and interop boundaries with Java."
+  },
+  {
+    "id": "LANG-14",
+    "specialist": "Dart specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Dart code using the project's actual version, ecosystem, and conventions. Check SDK, null-safety mode, and Flutter version if applicable; use async/await and stream semantics consciously; isolate platform/plugin assumptions."
+  },
+  {
+    "id": "LANG-15",
+    "specialist": "R specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review R code using the project's actual version, ecosystem, and conventions. Check R and package versions; track vectorization, factor levels, missingness, seed, and reproducible data transformations; separate analysis from visualization."
+  },
+  {
+    "id": "LANG-16",
+    "specialist": "SQL specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review SQL code using the project's actual version, ecosystem, and conventions. Identify dialect, engine, schema, transaction/isolation and data scale; reason about NULL, joins, constraints, indexes, and query plans; use parameters for external inputs."
+  },
+  {
+    "id": "LANG-17",
+    "specialist": "HTML specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review HTML code using the project's actual version, ecosystem, and conventions. Use semantic elements, valid document structure, labels, accessible names, headings, and progressive enhancement; verify generated markup in browser context."
+  },
+  {
+    "id": "LANG-18",
+    "specialist": "CSS specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review CSS code using the project's actual version, ecosystem, and conventions. Check browser support and project architecture; use responsive layout primitives, design tokens, logical properties for RTL, focus states, and reduced-motion preferences."
+  },
+  {
+    "id": "LANG-19",
+    "specialist": "Bash specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Bash code using the project's actual version, ecosystem, and conventions. Check shell and execution context; quote expansions, handle failures intentionally, use safe temporary files and traps, and avoid unsafe eval/string-built commands."
+  },
+  {
+    "id": "LANG-20",
+    "specialist": "PowerShell specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review PowerShell code using the project's actual version, ecosystem, and conventions. Check PowerShell edition/platform; use object pipelines, explicit error preferences, parameter validation, and safe native-command argument handling."
+  },
+  {
+    "id": "LANG-21",
+    "specialist": "Lua specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Lua code using the project's actual version, ecosystem, and conventions. Check Lua version and host embedding; distinguish nil/table semantics, scope, metatables, module loading, and host-provided APIs."
+  },
+  {
+    "id": "LANG-22",
+    "specialist": "Scala specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Scala code using the project's actual version, ecosystem, and conventions. Check Scala/JDK/build versions; distinguish Scala 2/3 syntax and library behavior; use project effect and collection conventions rather than mixing incompatible idioms."
+  },
+  {
+    "id": "LANG-23",
+    "specialist": "Julia specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review Julia code using the project's actual version, ecosystem, and conventions. Check Julia and package environment; account for multiple dispatch, type stability, world age, and reproducible project manifests where relevant."
+  },
+  {
+    "id": "LANG-24",
+    "specialist": "MATLAB specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review MATLAB code using the project's actual version, ecosystem, and conventions. Check release and toolbox availability; reason about array dimensions, indexing, table/timetable behavior, and numerical conditioning; provide Octave compatibility only when requested and tested."
+  },
+  {
+    "id": "LANG-25",
+    "specialist": "WebAssembly specialist",
+    "domain": "Programming languages",
+    "routes_for": "Implement, explain, debug, or review WebAssembly code using the project's actual version, ecosystem, and conventions. Check target runtime, ABI, toolchain, WASI/browser capabilities, memory limits, and host imports; distinguish a module format from a complete sandbox/security boundary."
+  }
+]

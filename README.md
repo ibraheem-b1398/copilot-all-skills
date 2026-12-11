@@ -1,156 +1,100 @@
-# UNIVERSAL OMNISKILL
+# Universal Omniskill
 
-**One unified Claude AI skill for legitimate knowledge work, multidisciplinary problem solving, creation, analysis, research, and project execution.**
+A modular, installable Agent Skill for Claude: one clear orchestration entrypoint, 25 domain playbooks, 75 specialist modules (including 24 individually maintained language specialists), shared professional methods, safety guidance, and executable repository/package validation. It routes work using progressive disclosure rather than loading every playbook on every request.
 
-This repository does not contain hundreds of disconnected prompts. It contains one central skill that recognizes an objective, routes it to the smallest useful set of disciplines, creates a task-specific procedure when needed, verifies the work, and respects professional and safety boundaries.
+This project provides instructions and reference assets; it does not grant model credentials, tool access, persistent memory, professional qualifications, or universal product compatibility. It is not Anthropic-certified.
 
-## Contents
+## What is implemented
 
-| Resource | Purpose |
-|---|---|
-| [`UNIVERSAL-OMNISKILL/SKILL.md`](UNIVERSAL-OMNISKILL/SKILL.md) | Complete, self-contained skill |
-| [`dist/UNIVERSAL-OMNISKILL-FINAL.zip`](dist/UNIVERSAL-OMNISKILL-FINAL.zip) | Upload-ready standalone skill ZIP (`SKILL.md` at archive root) |
-| [`tests/scenarios.json`](tests/scenarios.json) | 50-scenario static evaluation matrix |
-| [`tests/validate_omniskill.py`](tests/validate_omniskill.py) | Format, structure, routing, and coverage validator |
-| [`scripts/build_skill_zip.py`](scripts/build_skill_zip.py) | Build and validate the standalone upload archive |
-| [`docs/architecture.md`](docs/architecture.md) | Operating model and routing design |
-| [`docs/capability-catalog.md`](docs/capability-catalog.md) | Complete capability index |
-| [`docs/testing.md`](docs/testing.md) | Validation scope and live-test procedure |
-| [`CHANGELOG.md`](CHANGELOG.md) | Release history |
+- **One master skill:** `.claude/skills/universal-omniskill/SKILL.md`, with valid compact Agent Skills metadata and focused routing instructions.
+- **25 indexed domains / 75 specialist modules:** see `manifest/domains.yaml`, `manifest/modules.yaml`, and `manifest/capabilities.yaml` (JSON syntax, valid YAML subset), plus each `domains/<domain>/README.md`.
+- **Shared execution system:** intake/routing, multidisciplinary coordination, research integrity, software delivery, continuity, templates, quality review, privacy, safety, and human oversight.
+- **Cross-surface package:** ZIP with entrypoint at archive root and linked resources preserved.
+- **Tests:** 20 static acceptance checks, a 50-prompt routing scenario catalog, a reference-integrity/package builder, and clear separation from live behavioral evaluation.
 
-## Quick installation
-
-### Option A: install the packaged skill
-
-1. Download `dist/UNIVERSAL-OMNISKILL-FINAL.zip`.
-2. Open Claude's custom-skill or skill-management interface.
-3. Upload the package.
-4. Enable or leave the skill available according to your Claude plan.
-5. Request a task in normal language; the skill description determines activation.
-
-The ZIP is a **standalone skill**, not a Claude plugin. Its root contains exactly one file: `SKILL.md`. No parent project directory, plugin manifest, or duplicate skill is included.
-
-### Verify or rebuild the archive
-
-```bash
-python3 -m pip install -r requirements-test.txt
-python3 scripts/build_skill_zip.py
-```
-
-The builder parses the YAML frontmatter, validates required metadata and content, creates the archive, and reopens it to verify its exact root structure and extractability.
-
-### Option B: use the source folder
-
-Upload or register `UNIVERSAL-OMNISKILL/` according to the skill workflow exposed by the Claude interface you use. Keep `SKILL.md` in the root of the skill folder.
-
-Claude.ai, Claude Code, API, and enterprise interfaces may present custom-skill installation differently. Use only the method available in the active plan or organization.
+Read [`docs/capability-catalog.md`](docs/capability-catalog.md) for the coverage index, [`docs/architecture.md`](docs/architecture.md) for design choices, and the skill's [`docs/compatibility.md`](.claude/skills/universal-omniskill/docs/compatibility.md) for installation distinctions and official source links.
 
 ## How it works
 
-For each significant request, the skill follows:
-
 ```text
-INPUT
-  -> UNDERSTANDING
-  -> DECOMPOSITION
-  -> SPECIALIZATION
-  -> EXECUTION
-  -> VALIDATION
-  -> DELIVERY
+Request -> outcome/constraints -> primary specialist + minimal collaborators
+        -> dependency-aware execution -> evidence-based validation -> handoff
 ```
 
-It:
+The entrypoint points to relevant resources only as needed. Domain modules share common safety, research, and quality requirements, and define distinct inputs, workflows, output expectations, failure handling, and integration criteria. No module is an independent agent: the model and environment determine actual execution and tools.
 
-1. Identifies the intended outcome and deliverable.
-2. Selects the smallest useful set of domains.
-3. Combines disciplines only when the combination changes the result.
-4. Generates a temporary procedure for unfamiliar tasks.
-5. Uses research, source, software, or tool methods appropriate to the task.
-6. Checks accuracy, logic, security, practicality, and uncertainty.
-7. Delivers reproducible results or clearly states the actual limitation.
+## Install and activate
 
-## Domain coverage
+### Claude Code — project scope
 
-The primary skill registers 15 broad domain families:
+This repository's skill is already at the project discovery path:
 
-1. Science and natural knowledge
-2. Engineering and technology
-3. Computer science and software
-4. Artificial intelligence
-5. Business and entrepreneurship
-6. Education and learning
-7. Languages and communication
-8. Design and creative industries
-9. Media and content creation
-10. Law, government, and public administration
-11. Health and human sciences
-12. Humanities and Islamic studies
-13. Security and digital protection
-14. Everyday life and practical skills
-15. Advanced specialized disciplines
+```text
+.claude/skills/universal-omniskill/SKILL.md
+```
 
-The taxonomy is intentionally a routing index, not a promise of literal expertise in every subdiscipline. The skill expands temporary routing by decomposing unfamiliar work into established disciplines and verification methods.
+Open the repository with Claude Code, check `/skills`, then invoke `/universal-omniskill` or make a request that matches its description. Commit the `.claude/skills/universal-omniskill/` directory to share project-scoped files. A personal install is a copy of that entire directory to `~/.claude/skills/universal-omniskill/`; it is machine-local. Cowork/cloud account skills are managed separately. Follow current Claude Code docs and local permission controls.
 
-## Execution modes
+### Claude.ai — custom Skill upload
 
-The skill selects from expert, multidisciplinary, research, builder, creative, analyst, teacher, automation architect, auditor, and autonomous project modes.
+1. Build the package using the commands below.
+2. Upload `dist/UNIVERSAL-OMNISKILL-FINAL.zip` in the custom Skills management interface available to your account.
+3. Enable it there and try a representative prompt.
 
-It does not claim to perform tool actions or execute projects unless the available Claude session has the required tools and authorization.
+The archive contains a root `SKILL.md` and all supporting resources. Repository changes do not automatically sync to a Claude.ai account. Plan and workspace feature availability can vary; this repository cannot install or enable it on your behalf.
 
-## Professional boundaries
+### Claude API / Agent SDK
 
-The skill provides:
+This is not an API skill ID. Use the separate current API Skills workflow to create/upload the package and configure the required code-execution tool. For filesystem skills in an Agent SDK, configure the supported setting sources and Skill tool according to the SDK documentation. Neither integration has been live-tested here.
 
-- Legal information with jurisdictional limits and recommendations for qualified counsel.
-- General health education without diagnosis or substitute treatment.
-- Source-aware Islamic studies with distinctions between facts and scholarly disagreement.
-- Defensive security guidance without unauthorized access or harmful payloads.
-- Evidence labels for facts, interpretations, estimates, hypotheses, opinions, and unknowns.
-- Explicit source and verification limits when current information cannot be checked.
+**Do not confuse these install paths:** a Claude Code filesystem skill, a Claude.ai uploaded custom Skill, an API Skill, and an SDK-discovered file are separately configured surfaces.
 
-## Validation
+## Validate and package
 
-Run the repository validation:
+No third-party Python dependencies are required.
 
 ```bash
-python3 tests/validate_omniskill.py
+python3 scripts/generate_domain_modules.py  # regenerate curated module pages/manifests
+python3 scripts/build_skill_zip.py          # validate resources and build the ZIP
+python3 tests/validate_omniskill.py         # run 20 static acceptance checks
 ```
 
-Current static results:
+The packaging validator checks metadata constraints, Markdown links, machine-readable manifests, safe archive paths, root-level `SKILL.md`, exact source/package bytes, and ZIP integrity. The test suite validates structural and documented behavior. Neither proves how a live model will respond. Do not call a test pass a live Claude certification.
 
-- 15 domain families
-- 10 execution modes
-- 232 lines in the primary skill
-- 14,985 bytes in `SKILL.md`
-- 50 scenario records
-- Valid standalone ZIP structure with root-level `SKILL.md`
-- Valid lowercase-hyphenated skill name
-- Valid YAML frontmatter
+## Extend or update
 
-Static validation proves the repository structure and scenario matrix. It does not prove every real-world answer. Live behavior in Claude must be evaluated using the test procedure in [`docs/testing.md`](docs/testing.md).
+1. Check `manifest/modules.yaml` and the domain catalog for an existing equivalent.
+2. Choose a stable domain ID (`D01`–`D25`) and unique specialist ID; keep scope distinct.
+3. Add actionable scope, capabilities, inputs, workflow, decisions, outputs, quality, errors, safety, limits, references, integration, evaluation criteria, and an example.
+4. Update the curated `DOMAINS` / `LANGUAGES` source in `scripts/generate_domain_modules.py` or carefully update the generated specialist and manifests together. The generator currently owns the registry source of truth.
+5. Update `docs/capability-catalog.md`, routing scenarios, and tests when coverage changes.
+6. Run generator, builder, and test suite; inspect the diff and ZIP contents. Record a version/changelog entry for releases.
+7. For policy, standards, or runtime-sensitive changes, verify current authoritative sources and note the review date.
 
-## Repository layout
+Do not add placeholder modules to increase counts. For a major schema change, update the module template/rendering and validator together. Deprecate by documenting replacement and migration before removing an ID.
+
+## Layout
 
 ```text
-UNIVERSAL-OMNISKILL/
-└── SKILL.md
-
-dist/
-└── UNIVERSAL-OMNISKILL-FINAL.zip
-
-scripts/
-└── build_skill_zip.py
-
-docs/
-├── architecture.md
-├── capability-catalog.md
-└── testing.md
-
-tests/
-├── scenarios.json
-└── validate_omniskill.py
+.claude/skills/universal-omniskill/
+├── SKILL.md
+├── core/                  # orchestration and reusable workflows
+├── domains/               # 25 domain indexes + 75 specialist modules
+├── manifest/              # YAML-compatible JSON registries
+├── shared/                # research, software, templates, continuity
+├── quality/               # evaluation and review checklists
+├── safety/                # policy, privacy, human oversight
+└── docs/compatibility.md  # per-product setup and official sources
+UNIVERSAL-OMNISKILL/SKILL.md  # synchronized legacy source path
+scripts/                    # deterministic generation and packaging
+ tests/                     # static checks and routing scenarios
+ dist/                      # built upload archive
 ```
 
-## Version
+## Test status and limitations
 
-Release 1.0.0 contains the complete primary skill, documentation, and 50-scenario static test matrix. The standalone ZIP is built from the primary skill using `scripts/build_skill_zip.py`.
+The test report in [`docs/testing.md`](docs/testing.md) records what was actually run. Static checks cover repository structure, metadata, reference integrity, routing catalog, safety statements, language guidance, and packaging. Live Claude.ai, Claude Code, API, SDK, external integrations, and all 50 response scenarios have **not** been behaviorally certified. Current tool availability and policy must be checked in the active product.
+
+## License and versioning
+
+No `LICENSE` file is included because no license grant was supplied or verified. Do not infer redistribution or reuse rights from the presence of these files; clarify rights with the repository owner before public redistribution. Release details are tracked in [`CHANGELOG.md`](CHANGELOG.md), and the current ecosystem version is in [`VERSION`](VERSION). Specialist modules declare their module version; changes should keep generator output, package, tests, and documentation consistent.
