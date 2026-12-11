@@ -1,6 +1,6 @@
 # GitHub Copilot Repository Instructions
 
-Use the `comprehensive-ai` skill for software engineering tasks.
+Use `UNIVERSAL-OMNISKILL/SKILL.md` as the repository's unified engineering and project-operation skill.
 
 ## Core behavior
 
