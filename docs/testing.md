@@ -19,19 +19,25 @@ The validator checks:
 - Exactly 50 unique scenario records exist.
 - Every scenario contains a prompt, domain, mode, and route.
 
-## Package validation
+## Standalone upload ZIP
 
-Verify the distributable archive:
+Build and validate the standalone upload archive:
 
 ```bash
-unzip -t dist/UNIVERSAL-OMNISKILL.skill
+python3 -m pip install -r requirements-test.txt
+python3 scripts/build_skill_zip.py
 ```
 
-The package must include:
+The ZIP follows the standalone skill layout required by the Claude upload validator:
 
 ```text
-UNIVERSAL-OMNISKILL/SKILL.md
+ZIP ROOT
+└── SKILL.md
 ```
+
+The builder checks that the ZIP contains exactly one entry named `SKILL.md`, has valid YAML frontmatter, uses the expected skill name and description, has readable Markdown content, has no broken local Markdown links, and can be reopened and extracted without changing the skill content. It deliberately does not include `.claude-plugin/plugin.json`, because this is not a plugin bundle.
+
+The previous nested `.skill` archive was removed because its internal root layout did not match the standalone upload format shown by the validator.
 
 ## Scenario matrix
 

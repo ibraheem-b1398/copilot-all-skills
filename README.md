@@ -9,9 +9,10 @@ This repository does not contain hundreds of disconnected prompts. It contains o
 | Resource | Purpose |
 |---|---|
 | [`UNIVERSAL-OMNISKILL/SKILL.md`](UNIVERSAL-OMNISKILL/SKILL.md) | Complete, self-contained skill |
-| [`dist/UNIVERSAL-OMNISKILL.skill`](dist/UNIVERSAL-OMNISKILL.skill) | Distributable Claude skill archive |
+| [`dist/UNIVERSAL-OMNISKILL-FINAL.zip`](dist/UNIVERSAL-OMNISKILL-FINAL.zip) | Upload-ready standalone skill ZIP (`SKILL.md` at archive root) |
 | [`tests/scenarios.json`](tests/scenarios.json) | 50-scenario static evaluation matrix |
 | [`tests/validate_omniskill.py`](tests/validate_omniskill.py) | Format, structure, routing, and coverage validator |
+| [`scripts/build_skill_zip.py`](scripts/build_skill_zip.py) | Build and validate the standalone upload archive |
 | [`docs/architecture.md`](docs/architecture.md) | Operating model and routing design |
 | [`docs/capability-catalog.md`](docs/capability-catalog.md) | Complete capability index |
 | [`docs/testing.md`](docs/testing.md) | Validation scope and live-test procedure |
@@ -21,19 +22,22 @@ This repository does not contain hundreds of disconnected prompts. It contains o
 
 ### Option A: install the packaged skill
 
-1. Download `dist/UNIVERSAL-OMNISKILL.skill`.
+1. Download `dist/UNIVERSAL-OMNISKILL-FINAL.zip`.
 2. Open Claude's custom-skill or skill-management interface.
 3. Upload the package.
 4. Enable or leave the skill available according to your Claude plan.
 5. Request a task in normal language; the skill description determines activation.
 
-### Option A alternative: verify the archive
+The ZIP is a **standalone skill**, not a Claude plugin. Its root contains exactly one file: `SKILL.md`. No parent project directory, plugin manifest, or duplicate skill is included.
+
+### Verify or rebuild the archive
 
 ```bash
-unzip -t dist/UNIVERSAL-OMNISKILL.skill
+python3 -m pip install -r requirements-test.txt
+python3 scripts/build_skill_zip.py
 ```
 
-The archive must contain `UNIVERSAL-OMNISKILL/SKILL.md`.
+The builder parses the YAML frontmatter, validates required metadata and content, creates the archive, and reopens it to verify its exact root structure and extractability.
 
 ### Option B: use the source folder
 
@@ -119,7 +123,7 @@ Current static results:
 - 232 lines in the primary skill
 - 14,985 bytes in `SKILL.md`
 - 50 scenario records
-- Valid `.skill` archive structure
+- Valid standalone ZIP structure with root-level `SKILL.md`
 - Valid lowercase-hyphenated skill name
 - Valid YAML frontmatter
 
@@ -132,7 +136,10 @@ UNIVERSAL-OMNISKILL/
 └── SKILL.md
 
 dist/
-└── UNIVERSAL-OMNISKILL.skill
+└── UNIVERSAL-OMNISKILL-FINAL.zip
+
+scripts/
+└── build_skill_zip.py
 
 docs/
 ├── architecture.md
@@ -146,4 +153,4 @@ tests/
 
 ## Version
 
-Release 1.0.0 contains the complete primary skill, package archive, documentation, and 50-scenario static test matrix.
+Release 1.0.0 contains the complete primary skill, documentation, and 50-scenario static test matrix. The standalone ZIP is built from the primary skill using `scripts/build_skill_zip.py`.
