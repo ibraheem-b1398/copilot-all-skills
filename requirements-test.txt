@@ -1,1 +1,1 @@
-PyYAML>=6.0,<7
+# Validation and packaging scripts use the Python standard library only.

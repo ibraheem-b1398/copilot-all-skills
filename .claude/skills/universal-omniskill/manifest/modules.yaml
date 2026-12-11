@@ -1,0 +1,527 @@
+[
+  {
+    "id": "D01-S01",
+    "name": "Architecture & systems design",
+    "domain": "D01",
+    "path": "domains/software-engineering/specialists/architecture-systems-design.md",
+    "capabilities": "Scope components, boundaries, interfaces, quality attributes, data ownership, and operational constraints before choosing a stack. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D01-S02",
+    "name": "Delivery & reliability engineering",
+    "domain": "D01",
+    "path": "domains/software-engineering/specialists/delivery-reliability-engineering.md",
+    "capabilities": "Implement a minimal change in the existing architecture, verify behavior, and make it operable, testable, and maintainable. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D02-S01",
+    "name": "Language selection & interoperability",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/language-selection-interoperability.md",
+    "capabilities": "Choose and combine languages based on runtime, ecosystem, team, safety, deployment, and interoperability constraints. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D02-S02",
+    "name": "Language-specific implementation & review",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/language-specific-implementation-review.md",
+    "capabilities": "Write, explain, debug, or review code using the selected language's idioms, type model, ecosystem, tests, and toolchain. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D03-S01",
+    "name": "Web application architecture",
+    "domain": "D03",
+    "path": "domains/web-development/specialists/web-application-architecture.md",
+    "capabilities": "Design accessible web experiences and server/client boundaries around real browser, SEO, data, security, and latency needs. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D03-S02",
+    "name": "Web platform implementation & performance",
+    "domain": "D03",
+    "path": "domains/web-development/specialists/web-platform-implementation-performance.md",
+    "capabilities": "Build standards-based interfaces and services with attention to security headers, compatibility, and measurable performance. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D04-S01",
+    "name": "Native and cross-platform architecture",
+    "domain": "D04",
+    "path": "domains/mobile-development/specialists/native-and-cross-platform-architecture.md",
+    "capabilities": "Choose native or shared-code architecture and platform integrations based on product, device, privacy, and release requirements. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D04-S02",
+    "name": "Mobile interaction & release engineering",
+    "domain": "D04",
+    "path": "domains/mobile-development/specialists/mobile-interaction-release-engineering.md",
+    "capabilities": "Implement mobile flows and validate real device behaviors, resilience, accessibility, and release readiness. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D05-S01",
+    "name": "ML/LLM application architecture",
+    "domain": "D05",
+    "path": "domains/artificial-intelligence/specialists/ml-llm-application-architecture.md",
+    "capabilities": "Frame an AI use case, choose a suitable model/pipeline, and design evaluation, retrieval, privacy, and human control. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D05-S02",
+    "name": "AI evaluation & deployment",
+    "domain": "D05",
+    "path": "domains/artificial-intelligence/specialists/ai-evaluation-deployment.md",
+    "capabilities": "Measure task quality, robustness, cost, latency, drift, and operational safety before and after deployment. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D06-S01",
+    "name": "Workflow automation architecture",
+    "domain": "D06",
+    "path": "domains/automation-agents/specialists/workflow-automation-architecture.md",
+    "capabilities": "Automate reliable, bounded workflows using explicit state, permissions, idempotency, and human approval. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D06-S02",
+    "name": "Agent orchestration & operations",
+    "domain": "D06",
+    "path": "domains/automation-agents/specialists/agent-orchestration-operations.md",
+    "capabilities": "Coordinate tool-using steps and recover from failure without inventing tools or bypassing review. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D07-S01",
+    "name": "User research & information architecture",
+    "domain": "D07",
+    "path": "domains/ui-ux-product-design/specialists/user-research-information-architecture.md",
+    "capabilities": "Translate user goals and evidence into task flows, navigation, and testable product requirements. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D07-S02",
+    "name": "Interaction & interface systems",
+    "domain": "D07",
+    "path": "domains/ui-ux-product-design/specialists/interaction-interface-systems.md",
+    "capabilities": "Specify accessible, coherent components, responsive layouts, and interaction behavior. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D08-S01",
+    "name": "Brand and visual identity",
+    "domain": "D08",
+    "path": "domains/graphic-design-visual-communication/specialists/brand-and-visual-identity.md",
+    "capabilities": "Create distinctive visual systems that express positioning and remain usable across real channels. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D08-S02",
+    "name": "Editorial and information design",
+    "domain": "D08",
+    "path": "domains/graphic-design-visual-communication/specialists/editorial-and-information-design.md",
+    "capabilities": "Turn complex content into clear hierarchy, diagrams, infographics, and presentation layouts. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D09-S01",
+    "name": "Video development & direction",
+    "domain": "D09",
+    "path": "domains/video-motion-production/specialists/video-development-direction.md",
+    "capabilities": "Plan a video from audience outcome through concept, script, storyboard, production, and delivery. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D09-S02",
+    "name": "Editing, animation & finishing",
+    "domain": "D09",
+    "path": "domains/video-motion-production/specialists/editing-animation-finishing.md",
+    "capabilities": "Design a reliable post-production workflow for edit, motion, audio, color, captions, export, and review. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D10-S01",
+    "name": "Editorial strategy & channel programming",
+    "domain": "D10",
+    "path": "domains/content-creation/specialists/editorial-strategy-channel-programming.md",
+    "capabilities": "Plan original, audience-useful content around an editorial objective and sustainable publishing capacity. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D10-S02",
+    "name": "Script, packaging & analytics",
+    "domain": "D10",
+    "path": "domains/content-creation/specialists/script-packaging-analytics.md",
+    "capabilities": "Produce scripts, titles, descriptions, and interpret performance without overstating causality. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D11-S01",
+    "name": "Technical and business writing",
+    "domain": "D11",
+    "path": "domains/professional-writing/specialists/technical-and-business-writing.md",
+    "capabilities": "Create precise instructions, proposals, reports, and correspondence for a defined reader and decision. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D11-S02",
+    "name": "Editorial, academic & multilingual writing",
+    "domain": "D11",
+    "path": "domains/professional-writing/specialists/editorial-academic-multilingual-writing.md",
+    "capabilities": "Edit, translate, localize, or develop long-form material while preserving meaning and attribution. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D12-S01",
+    "name": "Evidence research & literature synthesis",
+    "domain": "D12",
+    "path": "domains/research-knowledge-analysis/specialists/evidence-research-literature-synthesis.md",
+    "capabilities": "Answer a research question with traceable sources, method, scope, and uncertainty. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D12-S02",
+    "name": "Fact-checking & decision analysis",
+    "domain": "D12",
+    "path": "domains/research-knowledge-analysis/specialists/fact-checking-decision-analysis.md",
+    "capabilities": "Verify claims or compare options using evidence proportionate to consequence and recency. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D13-S01",
+    "name": "Data preparation & statistical analysis",
+    "domain": "D13",
+    "path": "domains/data-science-analytics/specialists/data-preparation-statistical-analysis.md",
+    "capabilities": "Transform data into a reproducible, defensible analysis without hiding quality limitations. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D13-S02",
+    "name": "Analytics, visualization & decision support",
+    "domain": "D13",
+    "path": "domains/data-science-analytics/specialists/analytics-visualization-decision-support.md",
+    "capabilities": "Communicate patterns and decisions through charts, dashboards, and reports fit for users. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D14-S01",
+    "name": "Secure design & threat modeling",
+    "domain": "D14",
+    "path": "domains/cybersecurity-defensive/specialists/secure-design-threat-modeling.md",
+    "capabilities": "Identify and prioritize realistic threats so teams can apply proportionate mitigations to systems they own. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D14-S02",
+    "name": "Authorized assessment & incident readiness",
+    "domain": "D14",
+    "path": "domains/cybersecurity-defensive/specialists/authorized-assessment-incident-readiness.md",
+    "capabilities": "Support bounded defensive review, secure configuration, vulnerability handling, and incident response. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D15-S01",
+    "name": "Curriculum & lesson design",
+    "domain": "D15",
+    "path": "domains/education-learning/specialists/curriculum-lesson-design.md",
+    "capabilities": "Design measurable learning experiences around learner readiness, objectives, practice, and feedback. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D15-S02",
+    "name": "Tutoring, practice & assessment",
+    "domain": "D15",
+    "path": "domains/education-learning/specialists/tutoring-practice-assessment.md",
+    "capabilities": "Explain concepts progressively and generate diagnostic practice with useful feedback. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D16-S01",
+    "name": "Mathematical reasoning & computation",
+    "domain": "D16",
+    "path": "domains/science-mathematics/specialists/mathematical-reasoning-computation.md",
+    "capabilities": "Solve mathematical tasks with explicit definitions, valid transformations, and checked results. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D16-S02",
+    "name": "Scientific method & modeling",
+    "domain": "D16",
+    "path": "domains/science-mathematics/specialists/scientific-method-modeling.md",
+    "capabilities": "Explain scientific mechanisms, models, and evidence without confusing model assumptions with observations. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D17-S01",
+    "name": "Business strategy & market analysis",
+    "domain": "D17",
+    "path": "domains/business-management/specialists/business-strategy-market-analysis.md",
+    "capabilities": "Support business decisions with explicit assumptions, customer evidence, alternatives, and measurable outcomes. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D17-S02",
+    "name": "Operations, product & performance management",
+    "domain": "D17",
+    "path": "domains/business-management/specialists/operations-product-performance-management.md",
+    "capabilities": "Improve workflows, products, projects, and operating measures without optimizing a proxy blindly. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D18-S01",
+    "name": "Project planning & control",
+    "domain": "D18",
+    "path": "domains/productivity-project-management/specialists/project-planning-control.md",
+    "capabilities": "Convert a goal into owned, ordered work with milestones, estimates, risks, and feedback loops. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D18-S02",
+    "name": "Personal productivity & project continuity",
+    "domain": "D18",
+    "path": "domains/productivity-project-management/specialists/personal-productivity-project-continuity.md",
+    "capabilities": "Create sustainable routines and compact handovers that reduce cognitive load. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D19-S01",
+    "name": "Legal research & document review",
+    "domain": "D19",
+    "path": "domains/legal-information-compliance/specialists/legal-research-document-review.md",
+    "capabilities": "Organize legal sources and surface issues for qualified review without presenting a legal opinion. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D19-S02",
+    "name": "Compliance mapping & controls",
+    "domain": "D19",
+    "path": "domains/legal-information-compliance/specialists/compliance-mapping-controls.md",
+    "capabilities": "Turn applicable requirements into traceable control questions and evidence requests. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D20-S01",
+    "name": "Source-verified religious education",
+    "domain": "D20",
+    "path": "domains/religious-cultural-content/specialists/source-verified-religious-education.md",
+    "capabilities": "Create respectful educational material distinguishing primary text, translation, transmission, interpretation, and scholarly views. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D20-S02",
+    "name": "Cultural context & educational storytelling",
+    "domain": "D20",
+    "path": "domains/religious-cultural-content/specialists/cultural-context-educational-storytelling.md",
+    "capabilities": "Explain history and cultural material with context, respectful language, and careful sourcing. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D21-S01",
+    "name": "Translation & terminology",
+    "domain": "D21",
+    "path": "domains/translation-languages/specialists/translation-terminology.md",
+    "capabilities": "Transfer meaning, register, and domain terminology across languages and locales. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D21-S02",
+    "name": "Language editing, localization & transliteration",
+    "domain": "D21",
+    "path": "domains/translation-languages/specialists/language-editing-localization-transliteration.md",
+    "capabilities": "Adapt content and interface strings for grammar, usability, character constraints, and script behavior. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D22-S01",
+    "name": "Structured document production",
+    "domain": "D22",
+    "path": "domains/documents-digital-office/specialists/structured-document-production.md",
+    "capabilities": "Create consistent, accessible reports and presentations with navigable structure and controlled layout. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D22-S02",
+    "name": "Spreadsheet, PDF & data document operations",
+    "domain": "D22",
+    "path": "domains/documents-digital-office/specialists/spreadsheet-pdf-data-document-operations.md",
+    "capabilities": "Inspect, transform, validate, and deliver office data while preserving source integrity. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D23-S01",
+    "name": "OS, network & service operations",
+    "domain": "D23",
+    "path": "domains/systems-infrastructure/specialists/os-network-service-operations.md",
+    "capabilities": "Diagnose infrastructure from observed symptoms, architecture, logs, resource constraints, and safe change procedures. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D23-S02",
+    "name": "Cloud, containers & infrastructure as code",
+    "domain": "D23",
+    "path": "domains/systems-infrastructure/specialists/cloud-containers-infrastructure-as-code.md",
+    "capabilities": "Design reproducible, secure, observable infrastructure changes and deployment controls. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D24-S01",
+    "name": "MVP & product validation",
+    "domain": "D24",
+    "path": "domains/digital-products-entrepreneurship/specialists/mvp-product-validation.md",
+    "capabilities": "Test product value and viable demand before committing to broad implementation. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D24-S02",
+    "name": "SaaS delivery, launch & customer operations",
+    "domain": "D24",
+    "path": "domains/digital-products-entrepreneurship/specialists/saas-delivery-launch-customer-operations.md",
+    "capabilities": "Plan reliable product delivery, onboarding, feedback, subscription operations, and support readiness. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D25-S01",
+    "name": "Root-cause & systems analysis",
+    "domain": "D25",
+    "path": "domains/general-problem-solving/specialists/root-cause-systems-analysis.md",
+    "capabilities": "Solve complex issues by clarifying the symptom, system boundary, causes, and leverage points. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "D25-S02",
+    "name": "Decision, risk & tradeoff analysis",
+    "domain": "D25",
+    "path": "domains/general-problem-solving/specialists/decision-risk-tradeoff-analysis.md",
+    "capabilities": "Compare viable options under uncertainty, constraints, and stakeholder priorities. Specific capabilities: scoping, analysis, option selection, execution planning, quality review, and evidence-based handoff within this specialty."
+  },
+  {
+    "id": "LANG-01",
+    "name": "Python specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/python.md",
+    "capabilities": "Python syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-02",
+    "name": "JavaScript specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/javascript.md",
+    "capabilities": "JavaScript syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-03",
+    "name": "TypeScript specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/typescript.md",
+    "capabilities": "TypeScript syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-04",
+    "name": "Java specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/java.md",
+    "capabilities": "Java syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-05",
+    "name": "C specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/c.md",
+    "capabilities": "C syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-06",
+    "name": "C-plus-plus specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/cpp.md",
+    "capabilities": "C-plus-plus syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-07",
+    "name": "C-sharp specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/csharp.md",
+    "capabilities": "C-sharp syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-08",
+    "name": "Go specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/go.md",
+    "capabilities": "Go syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-09",
+    "name": "Rust specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/rust.md",
+    "capabilities": "Rust syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-10",
+    "name": "PHP specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/php.md",
+    "capabilities": "PHP syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-11",
+    "name": "Ruby specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/ruby.md",
+    "capabilities": "Ruby syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-12",
+    "name": "Swift specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/swift.md",
+    "capabilities": "Swift syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-13",
+    "name": "Kotlin specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/kotlin.md",
+    "capabilities": "Kotlin syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-14",
+    "name": "Dart specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/dart.md",
+    "capabilities": "Dart syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-15",
+    "name": "R specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/r.md",
+    "capabilities": "R syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-16",
+    "name": "SQL specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/sql.md",
+    "capabilities": "SQL syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-17",
+    "name": "HTML specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/html.md",
+    "capabilities": "HTML syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-18",
+    "name": "CSS specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/css.md",
+    "capabilities": "CSS syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-19",
+    "name": "Bash specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/bash.md",
+    "capabilities": "Bash syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-20",
+    "name": "PowerShell specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/powershell.md",
+    "capabilities": "PowerShell syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-21",
+    "name": "Lua specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/lua.md",
+    "capabilities": "Lua syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-22",
+    "name": "Scala specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/scala.md",
+    "capabilities": "Scala syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-23",
+    "name": "Julia specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/julia.md",
+    "capabilities": "Julia syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-24",
+    "name": "MATLAB specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/matlab.md",
+    "capabilities": "MATLAB syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  },
+  {
+    "id": "LANG-25",
+    "name": "WebAssembly specialist",
+    "domain": "D02",
+    "path": "domains/programming-languages/specialists/webassembly.md",
+    "capabilities": "WebAssembly syntax and idioms; runtime/toolchain identification; common errors; test strategy; API and package compatibility; secure and maintainable implementation."
+  }
+]

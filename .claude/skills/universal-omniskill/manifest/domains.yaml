@@ -1,0 +1,552 @@
+[
+  {
+    "id": "D01",
+    "name": "Software engineering",
+    "path": "domains/software-engineering/README.md",
+    "specialists": [
+      {
+        "id": "D01-S01",
+        "name": "Architecture & systems design",
+        "path": "domains/software-engineering/specialists/architecture-systems-design.md"
+      },
+      {
+        "id": "D01-S02",
+        "name": "Delivery & reliability engineering",
+        "path": "domains/software-engineering/specialists/delivery-reliability-engineering.md"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "name": "Programming languages",
+    "path": "domains/programming-languages/README.md",
+    "specialists": [
+      {
+        "id": "D02-S01",
+        "name": "Language selection & interoperability",
+        "path": "domains/programming-languages/specialists/language-selection-interoperability.md"
+      },
+      {
+        "id": "D02-S02",
+        "name": "Language-specific implementation & review",
+        "path": "domains/programming-languages/specialists/language-specific-implementation-review.md"
+      },
+      {
+        "id": "LANG-01",
+        "name": "Python specialist",
+        "path": "domains/programming-languages/specialists/python.md"
+      },
+      {
+        "id": "LANG-02",
+        "name": "JavaScript specialist",
+        "path": "domains/programming-languages/specialists/javascript.md"
+      },
+      {
+        "id": "LANG-03",
+        "name": "TypeScript specialist",
+        "path": "domains/programming-languages/specialists/typescript.md"
+      },
+      {
+        "id": "LANG-04",
+        "name": "Java specialist",
+        "path": "domains/programming-languages/specialists/java.md"
+      },
+      {
+        "id": "LANG-05",
+        "name": "C specialist",
+        "path": "domains/programming-languages/specialists/c.md"
+      },
+      {
+        "id": "LANG-06",
+        "name": "C-plus-plus specialist",
+        "path": "domains/programming-languages/specialists/cpp.md"
+      },
+      {
+        "id": "LANG-07",
+        "name": "C-sharp specialist",
+        "path": "domains/programming-languages/specialists/csharp.md"
+      },
+      {
+        "id": "LANG-08",
+        "name": "Go specialist",
+        "path": "domains/programming-languages/specialists/go.md"
+      },
+      {
+        "id": "LANG-09",
+        "name": "Rust specialist",
+        "path": "domains/programming-languages/specialists/rust.md"
+      },
+      {
+        "id": "LANG-10",
+        "name": "PHP specialist",
+        "path": "domains/programming-languages/specialists/php.md"
+      },
+      {
+        "id": "LANG-11",
+        "name": "Ruby specialist",
+        "path": "domains/programming-languages/specialists/ruby.md"
+      },
+      {
+        "id": "LANG-12",
+        "name": "Swift specialist",
+        "path": "domains/programming-languages/specialists/swift.md"
+      },
+      {
+        "id": "LANG-13",
+        "name": "Kotlin specialist",
+        "path": "domains/programming-languages/specialists/kotlin.md"
+      },
+      {
+        "id": "LANG-14",
+        "name": "Dart specialist",
+        "path": "domains/programming-languages/specialists/dart.md"
+      },
+      {
+        "id": "LANG-15",
+        "name": "R specialist",
+        "path": "domains/programming-languages/specialists/r.md"
+      },
+      {
+        "id": "LANG-16",
+        "name": "SQL specialist",
+        "path": "domains/programming-languages/specialists/sql.md"
+      },
+      {
+        "id": "LANG-17",
+        "name": "HTML specialist",
+        "path": "domains/programming-languages/specialists/html.md"
+      },
+      {
+        "id": "LANG-18",
+        "name": "CSS specialist",
+        "path": "domains/programming-languages/specialists/css.md"
+      },
+      {
+        "id": "LANG-19",
+        "name": "Bash specialist",
+        "path": "domains/programming-languages/specialists/bash.md"
+      },
+      {
+        "id": "LANG-20",
+        "name": "PowerShell specialist",
+        "path": "domains/programming-languages/specialists/powershell.md"
+      },
+      {
+        "id": "LANG-21",
+        "name": "Lua specialist",
+        "path": "domains/programming-languages/specialists/lua.md"
+      },
+      {
+        "id": "LANG-22",
+        "name": "Scala specialist",
+        "path": "domains/programming-languages/specialists/scala.md"
+      },
+      {
+        "id": "LANG-23",
+        "name": "Julia specialist",
+        "path": "domains/programming-languages/specialists/julia.md"
+      },
+      {
+        "id": "LANG-24",
+        "name": "MATLAB specialist",
+        "path": "domains/programming-languages/specialists/matlab.md"
+      },
+      {
+        "id": "LANG-25",
+        "name": "WebAssembly specialist",
+        "path": "domains/programming-languages/specialists/webassembly.md"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "name": "Web development",
+    "path": "domains/web-development/README.md",
+    "specialists": [
+      {
+        "id": "D03-S01",
+        "name": "Web application architecture",
+        "path": "domains/web-development/specialists/web-application-architecture.md"
+      },
+      {
+        "id": "D03-S02",
+        "name": "Web platform implementation & performance",
+        "path": "domains/web-development/specialists/web-platform-implementation-performance.md"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "name": "Mobile development",
+    "path": "domains/mobile-development/README.md",
+    "specialists": [
+      {
+        "id": "D04-S01",
+        "name": "Native and cross-platform architecture",
+        "path": "domains/mobile-development/specialists/native-and-cross-platform-architecture.md"
+      },
+      {
+        "id": "D04-S02",
+        "name": "Mobile interaction & release engineering",
+        "path": "domains/mobile-development/specialists/mobile-interaction-release-engineering.md"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "name": "Artificial intelligence",
+    "path": "domains/artificial-intelligence/README.md",
+    "specialists": [
+      {
+        "id": "D05-S01",
+        "name": "ML/LLM application architecture",
+        "path": "domains/artificial-intelligence/specialists/ml-llm-application-architecture.md"
+      },
+      {
+        "id": "D05-S02",
+        "name": "AI evaluation & deployment",
+        "path": "domains/artificial-intelligence/specialists/ai-evaluation-deployment.md"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "name": "Automation & agentic systems",
+    "path": "domains/automation-agents/README.md",
+    "specialists": [
+      {
+        "id": "D06-S01",
+        "name": "Workflow automation architecture",
+        "path": "domains/automation-agents/specialists/workflow-automation-architecture.md"
+      },
+      {
+        "id": "D06-S02",
+        "name": "Agent orchestration & operations",
+        "path": "domains/automation-agents/specialists/agent-orchestration-operations.md"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "name": "UI/UX & product design",
+    "path": "domains/ui-ux-product-design/README.md",
+    "specialists": [
+      {
+        "id": "D07-S01",
+        "name": "User research & information architecture",
+        "path": "domains/ui-ux-product-design/specialists/user-research-information-architecture.md"
+      },
+      {
+        "id": "D07-S02",
+        "name": "Interaction & interface systems",
+        "path": "domains/ui-ux-product-design/specialists/interaction-interface-systems.md"
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "name": "Graphic design & visual communication",
+    "path": "domains/graphic-design-visual-communication/README.md",
+    "specialists": [
+      {
+        "id": "D08-S01",
+        "name": "Brand and visual identity",
+        "path": "domains/graphic-design-visual-communication/specialists/brand-and-visual-identity.md"
+      },
+      {
+        "id": "D08-S02",
+        "name": "Editorial and information design",
+        "path": "domains/graphic-design-visual-communication/specialists/editorial-and-information-design.md"
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "name": "Video production & motion graphics",
+    "path": "domains/video-motion-production/README.md",
+    "specialists": [
+      {
+        "id": "D09-S01",
+        "name": "Video development & direction",
+        "path": "domains/video-motion-production/specialists/video-development-direction.md"
+      },
+      {
+        "id": "D09-S02",
+        "name": "Editing, animation & finishing",
+        "path": "domains/video-motion-production/specialists/editing-animation-finishing.md"
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "name": "Content creation",
+    "path": "domains/content-creation/README.md",
+    "specialists": [
+      {
+        "id": "D10-S01",
+        "name": "Editorial strategy & channel programming",
+        "path": "domains/content-creation/specialists/editorial-strategy-channel-programming.md"
+      },
+      {
+        "id": "D10-S02",
+        "name": "Script, packaging & analytics",
+        "path": "domains/content-creation/specialists/script-packaging-analytics.md"
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "name": "Professional writing",
+    "path": "domains/professional-writing/README.md",
+    "specialists": [
+      {
+        "id": "D11-S01",
+        "name": "Technical and business writing",
+        "path": "domains/professional-writing/specialists/technical-and-business-writing.md"
+      },
+      {
+        "id": "D11-S02",
+        "name": "Editorial, academic & multilingual writing",
+        "path": "domains/professional-writing/specialists/editorial-academic-multilingual-writing.md"
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "name": "Research & knowledge analysis",
+    "path": "domains/research-knowledge-analysis/README.md",
+    "specialists": [
+      {
+        "id": "D12-S01",
+        "name": "Evidence research & literature synthesis",
+        "path": "domains/research-knowledge-analysis/specialists/evidence-research-literature-synthesis.md"
+      },
+      {
+        "id": "D12-S02",
+        "name": "Fact-checking & decision analysis",
+        "path": "domains/research-knowledge-analysis/specialists/fact-checking-decision-analysis.md"
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "name": "Data science & analytics",
+    "path": "domains/data-science-analytics/README.md",
+    "specialists": [
+      {
+        "id": "D13-S01",
+        "name": "Data preparation & statistical analysis",
+        "path": "domains/data-science-analytics/specialists/data-preparation-statistical-analysis.md"
+      },
+      {
+        "id": "D13-S02",
+        "name": "Analytics, visualization & decision support",
+        "path": "domains/data-science-analytics/specialists/analytics-visualization-decision-support.md"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "name": "Cybersecurity & defensive security",
+    "path": "domains/cybersecurity-defensive/README.md",
+    "specialists": [
+      {
+        "id": "D14-S01",
+        "name": "Secure design & threat modeling",
+        "path": "domains/cybersecurity-defensive/specialists/secure-design-threat-modeling.md"
+      },
+      {
+        "id": "D14-S02",
+        "name": "Authorized assessment & incident readiness",
+        "path": "domains/cybersecurity-defensive/specialists/authorized-assessment-incident-readiness.md"
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "name": "Education & learning",
+    "path": "domains/education-learning/README.md",
+    "specialists": [
+      {
+        "id": "D15-S01",
+        "name": "Curriculum & lesson design",
+        "path": "domains/education-learning/specialists/curriculum-lesson-design.md"
+      },
+      {
+        "id": "D15-S02",
+        "name": "Tutoring, practice & assessment",
+        "path": "domains/education-learning/specialists/tutoring-practice-assessment.md"
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "name": "Science & mathematics",
+    "path": "domains/science-mathematics/README.md",
+    "specialists": [
+      {
+        "id": "D16-S01",
+        "name": "Mathematical reasoning & computation",
+        "path": "domains/science-mathematics/specialists/mathematical-reasoning-computation.md"
+      },
+      {
+        "id": "D16-S02",
+        "name": "Scientific method & modeling",
+        "path": "domains/science-mathematics/specialists/scientific-method-modeling.md"
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "name": "Business & management",
+    "path": "domains/business-management/README.md",
+    "specialists": [
+      {
+        "id": "D17-S01",
+        "name": "Business strategy & market analysis",
+        "path": "domains/business-management/specialists/business-strategy-market-analysis.md"
+      },
+      {
+        "id": "D17-S02",
+        "name": "Operations, product & performance management",
+        "path": "domains/business-management/specialists/operations-product-performance-management.md"
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "name": "Productivity & project management",
+    "path": "domains/productivity-project-management/README.md",
+    "specialists": [
+      {
+        "id": "D18-S01",
+        "name": "Project planning & control",
+        "path": "domains/productivity-project-management/specialists/project-planning-control.md"
+      },
+      {
+        "id": "D18-S02",
+        "name": "Personal productivity & project continuity",
+        "path": "domains/productivity-project-management/specialists/personal-productivity-project-continuity.md"
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "name": "Legal information & compliance",
+    "path": "domains/legal-information-compliance/README.md",
+    "specialists": [
+      {
+        "id": "D19-S01",
+        "name": "Legal research & document review",
+        "path": "domains/legal-information-compliance/specialists/legal-research-document-review.md"
+      },
+      {
+        "id": "D19-S02",
+        "name": "Compliance mapping & controls",
+        "path": "domains/legal-information-compliance/specialists/compliance-mapping-controls.md"
+      }
+    ]
+  },
+  {
+    "id": "D20",
+    "name": "Religious & cultural content",
+    "path": "domains/religious-cultural-content/README.md",
+    "specialists": [
+      {
+        "id": "D20-S01",
+        "name": "Source-verified religious education",
+        "path": "domains/religious-cultural-content/specialists/source-verified-religious-education.md"
+      },
+      {
+        "id": "D20-S02",
+        "name": "Cultural context & educational storytelling",
+        "path": "domains/religious-cultural-content/specialists/cultural-context-educational-storytelling.md"
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "name": "Translation & languages",
+    "path": "domains/translation-languages/README.md",
+    "specialists": [
+      {
+        "id": "D21-S01",
+        "name": "Translation & terminology",
+        "path": "domains/translation-languages/specialists/translation-terminology.md"
+      },
+      {
+        "id": "D21-S02",
+        "name": "Language editing, localization & transliteration",
+        "path": "domains/translation-languages/specialists/language-editing-localization-transliteration.md"
+      }
+    ]
+  },
+  {
+    "id": "D22",
+    "name": "Documents & digital office",
+    "path": "domains/documents-digital-office/README.md",
+    "specialists": [
+      {
+        "id": "D22-S01",
+        "name": "Structured document production",
+        "path": "domains/documents-digital-office/specialists/structured-document-production.md"
+      },
+      {
+        "id": "D22-S02",
+        "name": "Spreadsheet, PDF & data document operations",
+        "path": "domains/documents-digital-office/specialists/spreadsheet-pdf-data-document-operations.md"
+      }
+    ]
+  },
+  {
+    "id": "D23",
+    "name": "Systems & infrastructure",
+    "path": "domains/systems-infrastructure/README.md",
+    "specialists": [
+      {
+        "id": "D23-S01",
+        "name": "OS, network & service operations",
+        "path": "domains/systems-infrastructure/specialists/os-network-service-operations.md"
+      },
+      {
+        "id": "D23-S02",
+        "name": "Cloud, containers & infrastructure as code",
+        "path": "domains/systems-infrastructure/specialists/cloud-containers-infrastructure-as-code.md"
+      }
+    ]
+  },
+  {
+    "id": "D24",
+    "name": "Digital products & entrepreneurship",
+    "path": "domains/digital-products-entrepreneurship/README.md",
+    "specialists": [
+      {
+        "id": "D24-S01",
+        "name": "MVP & product validation",
+        "path": "domains/digital-products-entrepreneurship/specialists/mvp-product-validation.md"
+      },
+      {
+        "id": "D24-S02",
+        "name": "SaaS delivery, launch & customer operations",
+        "path": "domains/digital-products-entrepreneurship/specialists/saas-delivery-launch-customer-operations.md"
+      }
+    ]
+  },
+  {
+    "id": "D25",
+    "name": "General problem solving",
+    "path": "domains/general-problem-solving/README.md",
+    "specialists": [
+      {
+        "id": "D25-S01",
+        "name": "Root-cause & systems analysis",
+        "path": "domains/general-problem-solving/specialists/root-cause-systems-analysis.md"
+      },
+      {
+        "id": "D25-S02",
+        "name": "Decision, risk & tradeoff analysis",
+        "path": "domains/general-problem-solving/specialists/decision-risk-tradeoff-analysis.md"
+      }
+    ]
+  }
+]

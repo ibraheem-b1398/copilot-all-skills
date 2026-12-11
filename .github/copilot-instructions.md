@@ -1,6 +1,6 @@
 # GitHub Copilot Repository Instructions
 
-Use `UNIVERSAL-OMNISKILL/SKILL.md` as the repository's unified engineering and project-operation skill.
+Use `.claude/skills/universal-omniskill/SKILL.md` as the canonical repository skill and load its linked references from that skill directory. `UNIVERSAL-OMNISKILL/SKILL.md` is a synchronized compatibility mirror; supporting files live beside the canonical skill, so do not resolve its relative resource links from the mirror directory.
 
 ## Core behavior
 
